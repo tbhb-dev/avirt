@@ -28,6 +28,6 @@ lockfile_platforms = ["linux-x64", "linux-arm64", "macos-arm64"]
 _.path = [".bazel_env/bin"]
 
 [tools]
-bazelisk = "1.30.0"
+bazelisk = "1.31.0"
 # Runs the git hooks that `tbhbdev alpha install` installs.
-prek = "0.5.11"
+prek = "0.5.12"
